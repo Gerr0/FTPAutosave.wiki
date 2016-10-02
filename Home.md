@@ -1,6 +1,6 @@
 # Welcome to the FTPAutosave wiki!
 
-Program copies files in FTP servers such as Robot controllers, and zips the copied files to a single file.
+Program copies files in FTP servers such as Robot controllers and zips the copied files to a single file.
 
 Program requires a device list in the same folder as the program.
 
